@@ -1,8 +1,8 @@
 # <img src="docs/icon-64.png" alt="" width="48" align="center"> Stemquill
 
 [![License](https://img.shields.io/badge/license-Stemquill_License-blue?style=flat-square)](LICENSE)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2412.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/search?query=Stemquill)
-[![itch.io](https://img.shields.io/badge/itch.io-%2412.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/stemquill)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2410.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/search?query=Stemquill)
+[![itch.io](https://img.shields.io/badge/itch.io-%2410.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/stemquill)
 [![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.itch.io/stemquill)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=flat-square)
 
@@ -13,7 +13,7 @@
   <a href="https://apps.microsoft.com/search?query=Stemquill"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-$12.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $12.99 on [itch.io](https://skynrlabs.itch.io/stemquill) (Windows, Mac and Linux).
+$10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $10.99 on [itch.io](https://skynrlabs.itch.io/stemquill) (Windows, Mac and Linux).
 
 🎧 **Try it free first.** The free demo is on [itch.io](https://skynrlabs.itch.io/stemquill) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill). Converting, every setting and the preview work in full. Saved MIDI stops at 1:00, it converts up to 3 stems at a time, and the all-stems file is in the full version.
 
@@ -66,14 +66,14 @@ Stemquill is the bridge: audio in, MIDI out, with a preview so you can hear the 
 
 ### Windows: Microsoft Store (recommended)
 
-1. Open **[Stemquill on the Microsoft Store](https://apps.microsoft.com/search?query=Stemquill)** and buy it ($12.99 USD, or the local price where you are).
+1. Open **[Stemquill on the Microsoft Store](https://apps.microsoft.com/search?query=Stemquill)** and buy it ($10.99 USD, or the local price where you are).
 2. Open **Stemquill** from the Start menu.
 
 The Store version is signed by Microsoft, so there's no security warning, it includes better chord detection, and it **updates itself** automatically. Every update is free. To remove it, use **Settings → Apps → Stemquill → Uninstall**.
 
 ### Windows: installer from itch.io
 
-1. Download **`Stemquill-Setup-x.y.z.exe`** from [itch.io](https://skynrlabs.itch.io/stemquill) ($12.99 USD).
+1. Download **`Stemquill-Setup-x.y.z.exe`** from [itch.io](https://skynrlabs.itch.io/stemquill) ($10.99 USD).
 2. Run it and click through the installer. No admin rights needed.
 3. Open **Stemquill** from the Start menu (or the desktop shortcut, if you ticked it).
 
@@ -83,7 +83,7 @@ To update, run the newer installer. To remove, use **Settings → Apps → Stemq
 
 ### Mac: app from itch.io
 
-1. Download the Mac app from [itch.io](https://skynrlabs.itch.io/stemquill) ($12.99 USD). It's one universal app for Apple Silicon and Intel Macs.
+1. Download the Mac app from [itch.io](https://skynrlabs.itch.io/stemquill) ($10.99 USD). It's one universal app for Apple Silicon and Intel Macs.
 2. Open the disk image (.dmg) and drag **Stemquill** into your **Applications** folder.
 3. Open **Stemquill** from Applications.
 
@@ -214,7 +214,7 @@ Stemquill runs entirely on your computer. Your audio is never uploaded anywhere.
 
 ## 💚 Support Stemquill
 
-Stemquill is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill) or [itch.io](https://skynrlabs.itch.io/stemquill), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill), starring the repo, and sharing it with other producers all help too.
+Stemquill is made by one person. If it saves you time, you can buy it for $10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill) or [itch.io](https://skynrlabs.itch.io/stemquill), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/search?query=Stemquill), starring the repo, and sharing it with other producers all help too.
 
 ---
 
