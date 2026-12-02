@@ -178,6 +178,18 @@ Some DAWs name octaves differently, so the same kick note can show as C1 or C2. 
 
 ---
 
+## 🎚️ Only Have the Full Song?
+
+Stemquill turns **stems** into MIDI: one instrument per file. If you only have the finished, mixed song, split it into stems first, then drop the stems into Stemquill.
+
+- **[Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui)**: free and open source, runs on your own computer (Windows, Mac and Linux).
+- **[BandLab Splitter](https://www.bandlab.com)**: free, in your browser or the BandLab app.
+- **[Moises](https://moises.ai)**: free plan with a monthly limit, on the web and mobile.
+- **[LALAL.AI](https://www.lalal.ai)**: paid plans, with a free trial, on the web.
+- **Your DAW may already have one:** Logic Pro, Ableton Live 12 Suite, FL Studio (Producer Edition and up) and Audacity (free, with its OpenVINO plugins) can all split songs into stems.
+
+Split stems always carry a little of the other instruments, so expect a bit more cleanup than with the original stems. Drums, bass and vocals convert best; the "other" stem (keys, guitar and synths together) is the hardest. Stemquill isn't connected to any of these tools.
+
 ## 💡 Tips
 
 - Automatic transcription is a starting point, not a finished part. Expect to fix some notes, especially toms, ghost notes and busy strumming.
