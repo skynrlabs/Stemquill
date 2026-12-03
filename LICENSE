@@ -1,14 +1,14 @@
-Stemquill License
+Skynr MIDI License
 
 Copyright (c) 2026 Skynr Labs. All rights reserved.
 
-Stemquill is proprietary software owned by Skynr Labs. This license covers the
-Stemquill app, for every version released after 5 November 2026, on every
-platform. By installing or using Stemquill you agree to it. If you don't agree,
-don't install or use Stemquill.
+Skynr MIDI (formerly called Stemquill) is proprietary software owned by Skynr Labs. This license covers the
+Skynr MIDI app, for every version released after 5 November 2026, on every
+platform. By installing or using Skynr MIDI you agree to it. If you don't agree,
+don't install or use Skynr MIDI.
 
 Stemquill 1.5.0 and earlier were released under the MIT License. Between then
-and 5 November 2026, the Stemquill source code published on GitHub was
+and 5 November 2026, the Skynr MIDI source code published on GitHub was
 available under an earlier version of this license. Copies of those versions
 stay under the licenses they were released with, and nothing here changes
 that.
@@ -17,15 +17,15 @@ that.
 1. WHAT YOU MAY DO
 
    a. Use the app. Skynr Labs gives you a personal, non-exclusive,
-      non-transferable license to install and use Stemquill on computers you own
+      non-transferable license to install and use Skynr MIDI on computers you own
       or control, for personal or commercial work. This applies however you
-      got Stemquill from Skynr Labs (itch.io, the Microsoft Store or anywhere else
+      got Skynr MIDI from Skynr Labs (itch.io, the Microsoft Store or anywhere else
       Skynr Labs offers it) and whatever you paid for it, including nothing.
 
-   b. Keep what you make. MIDI files and anything else you create with Stemquill
+   b. Keep what you make. MIDI files and anything else you create with Skynr MIDI
       belong to you. You may use them however you like, including in
       commercial music. You are responsible for having the rights to the audio you
-      put into Stemquill.
+      put into Skynr MIDI.
 
 
 2. WHAT YOU MAY NOT DO
@@ -34,35 +34,35 @@ that.
    allows it, you may not:
 
    a. copy, share, publish, sell, rent, lend, sublicense or otherwise
-      distribute Stemquill, changed or unchanged. Point people to where Skynr Labs
+      distribute Skynr MIDI, changed or unchanged. Point people to where Skynr Labs
       offers it instead;
 
-   b. modify, decompile, disassemble or reverse-engineer Stemquill, except as
+   b. modify, decompile, disassemble or reverse-engineer Skynr MIDI, except as
       section 3 allows;
 
    c. remove or change any copyright or license notice; or
 
-   d. use the names "Stemquill" or "Skynr Labs", or the Stemquill logo, to promote
+   d. use the names "Skynr MIDI", "Skynr MIDI" or "Skynr Labs", or their logos, to promote
       anything that isn't made by Skynr Labs.
 
 
 3. OTHER PEOPLE'S SOFTWARE
 
-   Stemquill includes open-source libraries made by others. Each one stays under
+   Skynr MIDI includes open-source libraries made by others. Each one stays under
    its own license, listed in THIRD_PARTY_LICENSES.txt and in the app under
    Help > About > Open-source licenses. Nothing in this license limits the
    rights those licenses give you. In particular, where a library's license
    (such as the GNU LGPL) lets you change or replace that library, you may do
-   so, and reverse-engineer Stemquill only as far as is needed to do that and to
+   so, and reverse-engineer Skynr MIDI only as far as is needed to do that and to
    debug the result.
 
 
 4. CONTRIBUTIONS
 
-   If you send Skynr Labs a suggestion, a fix or anything else for Stemquill, you
+   If you send Skynr Labs a suggestion, a fix or anything else for Skynr MIDI, you
    confirm that you have the right to send it, and you give Skynr Labs a
    permanent, worldwide, royalty-free and irrevocable license to use, copy,
-   change, distribute and sublicense it, under any terms, as part of Stemquill
+   change, distribute and sublicense it, under any terms, as part of Skynr MIDI
    or otherwise.
 
 
@@ -74,7 +74,7 @@ that.
 
 6. NO WARRANTY
 
-   STEMQUILL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   SKYNR MIDI IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
@@ -83,14 +83,14 @@ that.
 
    IN NO EVENT SHALL SKYNR LABS OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM,
    DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH STEMQUILL OR THE USE
-   OF OR OTHER DEALINGS IN STEMQUILL, TO THE FULLEST EXTENT THE LAW ALLOWS.
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH SKYNR MIDI OR THE USE
+   OF OR OTHER DEALINGS IN SKYNR MIDI, TO THE FULLEST EXTENT THE LAW ALLOWS.
 
 
 8. ENDING THIS LICENSE
 
    If you break this license, your rights under it end automatically and you
-   must uninstall Stemquill. Sections 1b, 3, 6, 7 and 9 still apply after that.
+   must uninstall Skynr MIDI. Sections 1b, 3, 6, 7 and 9 still apply after that.
 
 
 9. GOVERNING LAW
