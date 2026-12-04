@@ -4,8 +4,8 @@
 
 [![License](https://img.shields.io/badge/license-Skynr_MIDI_License-blue?style=flat-square)](LICENSE)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2410.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/search?query=Skynr%20MIDI)
-[![itch.io](https://img.shields.io/badge/itch.io-%2410.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/stemquill)
-[![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.itch.io/stemquill)
+[![skynrlabs.com](https://img.shields.io/badge/skynrlabs.com-%2410.99-18C6CC?style=flat-square)](https://skynrlabs.com/midi/)
+[![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.com/midi/)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=flat-square)
 
 > Turn audio stems into MIDI for any DAW.  
@@ -15,11 +15,13 @@
   <a href="https://apps.microsoft.com/search?query=Skynr%20MIDI"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-$10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $10.99 on [itch.io](https://skynrlabs.itch.io/stemquill) (Windows, Mac and Linux).
+$10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $10.99 from [skynrlabs.com](https://skynrlabs.com/midi/) (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $19.99.
 
-🎧 **Try it free first.** The free demo is on [itch.io](https://skynrlabs.itch.io/stemquill) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). Converting, every setting and the preview work in full. Saved MIDI stops at 1:00, it converts up to 3 stems at a time, and the all-stems file is in the full version.
+🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/midi/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). Converting, every setting and the preview work in full. Saved MIDI stops at 1:00, it converts up to 3 stems at a time, and the all-stems file is in the full version.
 
 ![Skynr MIDI screenshot](docs/screenshot.png)
+
+**More:** [skynrlabs.com/midi](https://skynrlabs.com/midi/) &nbsp;·&nbsp; [Blog](https://skynrlabs.com/blog/) &nbsp;·&nbsp; [Support and FAQ](https://skynrlabs.com/support/) &nbsp;·&nbsp; [Contact](https://skynrlabs.com/contact/?app=midi)
 
 ---
 
@@ -64,6 +66,15 @@ Skynr MIDI is the bridge: audio in, MIDI out, with a preview so you can hear the
 
 ---
 
+## 📸 Screenshots
+
+<table>
+<tr><td width="50%"><img src="docs/shot-stems.png" alt="A whole folder of stems, each with its type"><br><sub>A whole folder of stems, each with its type</sub></td><td width="50%"><img src="docs/shot-vocal.png" alt="Vocals cleaned up into the notes that were sung"><br><sub>Vocals cleaned up into the notes that were sung</sub></td></tr>
+<tr><td width="50%"><img src="docs/shot-chords.png" alt="Chords with names, ready for your DAW"><br><sub>Chords with names, ready for your DAW</sub></td><td width="50%"><img src="docs/shot-drum-maps.png" alt="Drum maps for your drum plugin"><br><sub>Drum maps for your drum plugin</sub></td></tr>
+</table>
+
+---
+
 ## 📥 Install
 
 ### Windows: Microsoft Store (recommended)
@@ -73,9 +84,9 @@ Skynr MIDI is the bridge: audio in, MIDI out, with a preview so you can hear the
 
 The Store version is signed by Microsoft, so there's no security warning, it includes better chord detection, and it **updates itself** automatically. Every update is free. To remove it, use **Settings → Apps → Skynr MIDI → Uninstall**.
 
-### Windows: installer from itch.io
+### Windows: installer from skynrlabs.com
 
-1. Download **`Skynr MIDI_x.y.z_x64-setup.exe`** from [itch.io](https://skynrlabs.itch.io/stemquill) ($10.99 USD).
+1. Download **`Skynr MIDI_x.y.z_x64-setup.exe`** from [skynrlabs.com](https://skynrlabs.com/midi/) ($10.99 USD; payment and downloads are handled by itch.io).
 2. Run it and click through the installer. No admin rights needed.
 3. Open **Skynr MIDI** from the Start menu (or the desktop shortcut, if you ticked it).
 
@@ -83,9 +94,9 @@ The Store version is signed by Microsoft, so there's no security warning, it inc
 
 To update, run the newer installer. To remove, use **Settings → Apps → Skynr MIDI → Uninstall**.
 
-### Mac: app from itch.io
+### Mac: app from skynrlabs.com
 
-1. Download the Mac app from [itch.io](https://skynrlabs.itch.io/stemquill) ($10.99 USD). It's one universal app for Apple Silicon and Intel Macs.
+1. Download the Mac app from [skynrlabs.com](https://skynrlabs.com/midi/) ($10.99 USD; payment and downloads are handled by itch.io). It's one universal app for Apple Silicon and Intel Macs.
 2. Open the disk image (.dmg) and drag **Skynr MIDI** into your **Applications** folder.
 3. Open **Skynr MIDI** from Applications.
 
@@ -93,7 +104,7 @@ The Mac app is signed and notarized by Apple, so it opens without a security war
 
 ### Linux
 
-Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [itch.io](https://skynrlabs.itch.io/stemquill). Install the `.deb` with your software installer or `sudo apt install ./skynr-midi_*.deb`; or make the AppImage executable (`chmod +x Skynr*MIDI*.AppImage`) and run it.
+Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [skynrlabs.com](https://skynrlabs.com/midi/). Install the `.deb` with your software installer or `sudo apt install ./skynr-midi_*.deb`; or make the AppImage executable (`chmod +x Skynr*MIDI*.AppImage`) and run it.
 
 ---
 
@@ -207,16 +218,16 @@ Split stems always carry a little of the other instruments, so expect a bit more
 
 | Problem | Fix |
 |---|---|
-| **"Windows protected your PC"** when installing | That's the itch.io installer, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). |
-| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/Stemquill/issues). |
-| Skynr MIDI won't open | End any **Skynr MIDI.exe** in Task Manager and try again. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/Stemquill/issues). |
+| **"Windows protected your PC"** when installing | That's the installer from skynrlabs.com, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). |
+| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/SkynrMidi/issues). |
+| Skynr MIDI won't open | End any **Skynr MIDI.exe** in Task Manager and try again. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/SkynrMidi/issues). |
 | MIDI drifts out of time in the DAW | The project tempo doesn't match. Click **Detect** and set your DAW to that exact BPM, decimals included (121.31, not 121). If it's half or double what you expect, use the number that matches the song's feel. |
 | Too many junk notes | Click the stem and lower its **Sensitivity** (try 0.6); for drums, untick the drums you don't need. |
 | Missing quiet notes | Click the stem and raise its **Sensitivity** (try 1.0). |
 | Drums land on the wrong sounds | Pick the drum map that matches your plugin (in a drum stem's settings), or type your own note numbers on the **Settings** page. |
 | No sound when previewing | Check the output device on the **Settings** page and your volume. If it can't play, the status line says why; the notes still show on the right. |
 
-Still stuck? [Open an issue](https://github.com/skynrlabs/Stemquill/issues) with your settings and, if you can share it, a short clip of the stem.
+Still stuck? [Open an issue](https://github.com/skynrlabs/SkynrMidi/issues) with your settings and, if you can share it, a short clip of the stem.
 
 ---
 
@@ -228,13 +239,13 @@ Skynr MIDI runs entirely on your computer. Your audio is never uploaded anywhere
 
 ## 💚 Support Skynr MIDI
 
-Skynr MIDI is made by one person. If it saves you time, you can buy it for $10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) or [itch.io](https://skynrlabs.itch.io/stemquill), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI), starring the repo, and sharing it with other producers all help too.
+Skynr MIDI is made by one person. If it saves you time, you can buy it for $10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) or at [skynrlabs.com](https://skynrlabs.com/midi/) (both apps together are $19.99 with the [bundle](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master)), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI), starring the repo, and sharing it with other producers all help too.
 
 ---
 
 ## 🐞 Bugs and ideas
 
-Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/Stemquill/issues/new/choose). This repo is where Skynr MIDI is released and supported; the source code itself is private.
+Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/SkynrMidi/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=midi&kind=bug) on skynrlabs.com. This repo is where Skynr MIDI is released and supported; the source code itself is private.
 
 ## 🔒 Security
 
@@ -242,7 +253,7 @@ See [SECURITY.md](SECURITY.md) to report a vulnerability privately.
 
 ## 💬 Help
 
-Questions about using it? Email [support@skynrlabs.com](mailto:support@skynrlabs.com).
+Questions about using it? See [Support and FAQ](https://skynrlabs.com/support/), send a message with the [contact form](https://skynrlabs.com/contact/?app=midi), or email [support@skynrlabs.com](mailto:support@skynrlabs.com).
 
 ## 📄 License
 
@@ -250,7 +261,7 @@ Skynr MIDI is proprietary software under the [Skynr MIDI License](LICENSE). Copy
 
 - **You can** install and use Skynr MIDI on computers you own or control, whatever you paid for it.
 - **The music is yours.** MIDI you make with Skynr MIDI is yours to use however you like, commercial releases included.
-- **You can't** share, sell or reverse-engineer Skynr MIDI without written permission (except as the third-party libraries' own licenses allow). Point people to [itch.io](https://skynrlabs.itch.io/stemquill) or the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) instead.
+- **You can't** share, sell or reverse-engineer Skynr MIDI without written permission (except as the third-party libraries' own licenses allow). Point people to [skynrlabs.com](https://skynrlabs.com/midi/) or the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) instead.
 
 Earlier versions released under the MIT License, and the source code once published under the earlier source-available Stemquill License, stay under those licenses. See [LICENSE](LICENSE) for the full terms.
 
@@ -260,4 +271,4 @@ Skynr MIDI is built on [basic-pitch](https://github.com/spotify/basic-pitch) (Ap
 
 ---
 
-Made by [Skynr Labs](https://github.com/skynrlabs) &nbsp;·&nbsp; [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) &nbsp;·&nbsp; [itch.io](https://skynrlabs.itch.io/stemquill) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/skynrlabs)
+Made by [Skynr Labs](https://skynrlabs.com) &nbsp;·&nbsp; [skynrlabs.com](https://skynrlabs.com/midi/) &nbsp;·&nbsp; [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/skynrlabs)

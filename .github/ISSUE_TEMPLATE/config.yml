@@ -4,5 +4,5 @@ contact_links:
     url: mailto:support@skynrlabs.com?subject=Skynr%20MIDI%20help
     about: Email support@skynrlabs.com. Issues are for bugs and feature requests.
   - name: Report a security vulnerability
-    url: https://github.com/skynrlabs/Stemquill/security/advisories/new
+    url: https://github.com/skynrlabs/SkynrMidi/security/advisories/new
     about: Report it privately, not in a public issue. See SECURITY.md.
