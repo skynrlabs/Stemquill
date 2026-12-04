@@ -15,7 +15,7 @@
 
 Please report vulnerabilities privately via GitHub's built-in security advisory system:
 
-1. Go to the [Security tab](https://github.com/skynrlabs/Stemquill/security/advisories) of this repository.
+1. Go to the [Security tab](https://github.com/skynrlabs/SkynrMidi/security/advisories) of this repository.
 2. Click **"Report a vulnerability"**.
 3. Fill in the details — include steps to reproduce, affected component, and potential impact.
 
