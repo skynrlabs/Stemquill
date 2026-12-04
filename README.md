@@ -219,15 +219,15 @@ Split stems always carry a little of the other instruments, so expect a bit more
 | Problem | Fix |
 |---|---|
 | **"Windows protected your PC"** when installing | That's the installer from skynrlabs.com, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). |
-| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/Stemquill/issues). |
-| Skynr MIDI won't open | End any **Skynr MIDI.exe** in Task Manager and try again. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/Stemquill/issues). |
+| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/SkynrMidi/issues). |
+| Skynr MIDI won't open | End any **Skynr MIDI.exe** in Task Manager and try again. If it still won't start, tell us in [an issue](https://github.com/skynrlabs/SkynrMidi/issues). |
 | MIDI drifts out of time in the DAW | The project tempo doesn't match. Click **Detect** and set your DAW to that exact BPM, decimals included (121.31, not 121). If it's half or double what you expect, use the number that matches the song's feel. |
 | Too many junk notes | Click the stem and lower its **Sensitivity** (try 0.6); for drums, untick the drums you don't need. |
 | Missing quiet notes | Click the stem and raise its **Sensitivity** (try 1.0). |
 | Drums land on the wrong sounds | Pick the drum map that matches your plugin (in a drum stem's settings), or type your own note numbers on the **Settings** page. |
 | No sound when previewing | Check the output device on the **Settings** page and your volume. If it can't play, the status line says why; the notes still show on the right. |
 
-Still stuck? [Open an issue](https://github.com/skynrlabs/Stemquill/issues) with your settings and, if you can share it, a short clip of the stem.
+Still stuck? [Open an issue](https://github.com/skynrlabs/SkynrMidi/issues) with your settings and, if you can share it, a short clip of the stem.
 
 ---
 
@@ -245,7 +245,7 @@ Skynr MIDI is made by one person. If it saves you time, you can buy it for $10.9
 
 ## 🐞 Bugs and ideas
 
-Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/Stemquill/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=midi&kind=bug) on skynrlabs.com. This repo is where Skynr MIDI is released and supported; the source code itself is private.
+Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/SkynrMidi/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=midi&kind=bug) on skynrlabs.com. This repo is where Skynr MIDI is released and supported; the source code itself is private.
 
 ## 🔒 Security
 
