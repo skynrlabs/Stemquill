@@ -15,7 +15,7 @@
   <a href="https://apps.microsoft.com/search?query=Skynr%20MIDI"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-$10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $10.99 from [skynrlabs.com](https://skynrlabs.com/midi/) (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $19.99.
+$10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $10.99 from [skynrlabs.com](https://skynrlabs.com/midi/) (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $17.99.
 
 🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/midi/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). Converting, every setting and the preview work in full. Saved MIDI stops at 1:00, it converts up to 3 stems at a time, and the all-stems file is in the full version.
 
@@ -239,7 +239,7 @@ Skynr MIDI runs entirely on your computer. Your audio is never uploaded anywhere
 
 ## 💚 Support Skynr MIDI
 
-Skynr MIDI is made by one person. If it saves you time, you can buy it for $10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) or at [skynrlabs.com](https://skynrlabs.com/midi/) (both apps together are $19.99 with the [bundle](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master)), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI), starring the repo, and sharing it with other producers all help too.
+Skynr MIDI is made by one person. If it saves you time, you can buy it for $10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI) or at [skynrlabs.com](https://skynrlabs.com/midi/) (both apps together are $17.99 with the [bundle](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master)), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI), starring the repo, and sharing it with other producers all help too.
 
 ---
 
