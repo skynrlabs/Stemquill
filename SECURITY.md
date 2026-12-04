@@ -40,9 +40,9 @@ Out of scope:
 
 ## Security Design
 
-- **Local only.** Stemquill runs entirely on your computer. Audio is never uploaded.
+- **Local only.** Skynr MIDI runs entirely on your computer. Audio is never uploaded.
 - **No accounts, no network calls.** The app does not contact any server.
-- **Local storage.** Settings are stored in `settings.json` in your user app-data folder (`%APPDATA%\Stemquill` on Windows); previews are written to your system temp folder.
+- **Local storage.** Settings are stored in `settings.json` in your user app-data folder (`%APPDATA%\Skynr MIDI` on Windows); previews are written to your system temp folder.
 
 ---
 
